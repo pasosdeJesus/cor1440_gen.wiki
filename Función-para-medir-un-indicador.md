@@ -10,6 +10,7 @@ Note que recibe 3 parámetros:
 * fini con la fecha inicial de la medición
 * y ffin con la fecha final de medición
 
-La funcińo retorna un diccionario con 2 valores:
-* resind con el resultado de la medición del indicador
-* datosint: resultaod intermedios de la medición
+La función retorna un diccionario con 2 valores:
+* resind con el resultado de la medición del indicador (la evidencia son las actividades que aportaron al indicador).
+* datosint: resultados intermedios de la medición con posibles evidencias de los mismos.  Se trata de un vector cada posición es un diccionario con 2 valores: valor con el resultado intermedio y rutaevidencia con URL a una evidencia de la medición.
+
