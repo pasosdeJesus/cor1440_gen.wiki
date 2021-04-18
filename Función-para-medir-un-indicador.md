@@ -5,8 +5,9 @@ def medir_indicador_res_tipo_1(idacs, mind, fini, ffin)
 end    
 ```
 
-Note que recibe 3 parámetros:
+Note que recibe 4 parámetros:
 * idacs que  es un listado con las identificaciones de las actividades que le aportan al indicador (por tener alguna de las actividades de marco lógico especificadas en la medición)
+* mind Objeto  Cor1440Gen::Mindicadorpf de la medición que se está haciendo.
 * fini con la fecha inicial de la medición
 * y ffin con la fecha final de medición
 
