@@ -30,3 +30,6 @@ Hay una comparación de estos y otras herramientas OLAP de fuentes cerradas en <
 
 El lenguaje más estandarizado para OLAP es MDX, propuesto por Microsoft, su sintaxis se describe en <https://docs.microsoft.com/en-us/sql/mdx/multidimensional-expressions-mdx-reference?view=sql-server-ver15>
 
+Para Ruby encontramos:
+* [active_reporting](https://github.com/t27duck/active_reporting)
+* [mondrian-olap](https://www.ruby-toolbox.com/projects/mondrian-olap)
