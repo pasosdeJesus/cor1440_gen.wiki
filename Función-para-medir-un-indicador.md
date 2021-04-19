@@ -28,4 +28,5 @@ Los motores de fuentes abiertas que encontramos son:
 * [Mondrian](https://github.com/pentaho/mondrian)
 Hay una comparación de estos y otras herramientas OLAP de fuentes cerradas en <https://en.wikipedia.org/wiki/Comparison_of_OLAP_servers>.
 
-El lenguaje más estandarizado para OLAP es MDX, propuesto por Microsoft.
+El lenguaje más estandarizado para OLAP es MDX, propuesto por Microsoft, su sintaxis se describe en <https://docs.microsoft.com/en-us/sql/mdx/multidimensional-expressions-mdx-reference?view=sql-server-ver15>
+
