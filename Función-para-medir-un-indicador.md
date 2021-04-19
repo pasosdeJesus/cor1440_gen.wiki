@@ -20,16 +20,24 @@ La especificación de estas funciones en ruby es simple una vez se conoce ruby y
 
 Nos gustaría que los usuarios finales pudieran especificar una función de medición de una manera más directa, al menos para más casos de los que ahora se manejan, pero en un lenguaje simple y preferiblemente gráfico.
 
+# OLAP
+
 Se examina la posibilidad de OLAP (Online analytical processing) que inicialmente busca agilizar la consulta de grandes volumenes de información, reorganizandola en cubos multidimensionales. 
 Los motores de fuentes abiertas que encontramos son:
 * [Clickhouse](https://clickhouse.tech/)
 * [Druid](https://druid.apache.org/)
 * [Kylin](https://kylin.apache.org/)
-* [Mondrian](https://github.com/pentaho/mondrian)
+* [Mondrian](https://github.com/pentaho/mondrian) implementado en Java
 Hay una comparación de estos y otras herramientas OLAP de fuentes cerradas en <https://en.wikipedia.org/wiki/Comparison_of_OLAP_servers>.
 
 El lenguaje más estandarizado para OLAP es MDX, propuesto por Microsoft, su sintaxis se describe en <https://docs.microsoft.com/en-us/sql/mdx/multidimensional-expressions-mdx-reference?view=sql-server-ver15>
 
 Para Ruby encontramos:
 * [active_reporting](https://github.com/t27duck/active_reporting)
-* [mondrian-olap](https://www.ruby-toolbox.com/projects/mondrian-olap)
+* [mondrian-olap](https://www.ruby-toolbox.com/projects/mondrian-olap). 
+
+Exploramos más el caso de active_reporting en la rama `arep`  de cor1440_gen.  
+Suponemos que la tabla de hechos es la tabla actividad.   
+
+
+# Tablas dinámicas
