@@ -26,3 +26,5 @@ Los motores de fuentes abiertas que encontramos son:
 * [Druid](https://druid.apache.org/)
 * [Kylin](https://kylin.apache.org/)
 * [Mondrian](https://github.com/pentaho/mondrian)
+Hay una comparación de estos y otras herramientas OLAP de fuentes cerradas en <https://en.wikipedia.org/wiki/Comparison_of_OLAP_servers>.
+
