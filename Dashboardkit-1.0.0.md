@@ -82,6 +82,9 @@ La regla build copia de build a dist, algunos javascript y css:
 
 ## sass - Compila archivo .scss en css
 
+No hace más que procesar los scss para generar un css.  
+
+
 ## build-js - Copia Javascript
 
 Copia los javascript (*.js) de `src/assets/js` a  dist/assets/js` y de `src/assets/js/pages` a `dist/assets/js/pages`.
