@@ -94,7 +94,7 @@ Infortunadamente algunos de los Javascript de `src` ya están minimizados (`pcod
 
 * `pcoded.js` no usa modulos, resulta ser el javascript principal, está minimizado.
 * `vendor-all.min.js` parece usar UMD, esta minimizado.
-* `plugins/gmaps.min.js parecer usar UMD, está minimizado
+* `plugins/gmaps.min.js` parecer usar UMD, está minimizado
 
 Cada uno de los 3 js de `pages` requieren `jquery` y se agregan al DOM con `$(document).ready(function() { ...`. Se verifica que son cargados de manera individual desde `html/map-google.html`, `html/chart-apex.html` e `index.html`.
 
