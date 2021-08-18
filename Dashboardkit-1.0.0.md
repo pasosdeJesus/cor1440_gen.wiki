@@ -68,16 +68,18 @@ Los paquetes de `package.json` son:
 ## build
 La regla build copia de build a dist, algunos javascript y css:
 
+```
  js: [                                                                    
-            "node_modules/bootstrap/dist/js/bootstrap.min.js",                   
-            "node_modules/perfect-scrollbar/dist/perfect-scrollbar.min.js",      
-            "node_modules/feather-icons/dist/feather.min.js",                    
-            "node_modules/apexcharts/dist/apexcharts.min.js",                    
-        ],                                                                       
-        css: [                                                                   
-            "node_modules/bootstrap/dist/css/bootstrap.min.css",                 
-            "node_modules/animate.css/animate.min.css",    
-        ] 
+      "node_modules/bootstrap/dist/js/bootstrap.min.js",                   
+      "node_modules/perfect-scrollbar/dist/perfect-scrollbar.min.js",      
+      "node_modules/feather-icons/dist/feather.min.js",                    
+      "node_modules/apexcharts/dist/apexcharts.min.js",                    
+ ],                                                                       
+ css: [                                                                   
+       "node_modules/bootstrap/dist/css/bootstrap.min.css",                 
+       "node_modules/animate.css/animate.min.css",    
+ ] 
+```
 
 ## sass - Compila archivo .scss en css
 
