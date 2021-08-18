@@ -104,4 +104,4 @@ Esta regla copia de `src/html`  a `dist` pero haciendo inserciones de fragmentos
 
 ## imgmin
 
-Mediante el plugin para gulp https://www.npmjs.com/package/gulp-smushit optimiza las imagenes de src/assets/img 
+Mediante el plugin para gulp https://www.npmjs.com/package/gulp-smushit optimiza las imagenes de `src/assets/img`
