@@ -46,7 +46,7 @@ gulp build sass build-js build-html imgmin
 
 Las reglas de la generación se especifican en `gulpfile.js`.
 
-Entonces los paquetes citados en `package.json` y las 5 reglas del `gulpfile.js` (`build`,  `sass`, `build-js`, `build-html`, `imgmin`) permiten generar el ejemplo de dashboardkit que ilustra sus posibilidades.  
+Entonces los paquetes citados en `package.json` y las 5 reglas del `gulpfile.js` (`build`,  `sass`, `build-js`, `build-html` e `imgmin`) permiten generar el ejemplo de dashboardkit que ilustra sus posibilidades.  
 
 # Paquetes que emplea
 
@@ -88,19 +88,19 @@ No hace más que procesar los scss para generar un css.
 
 ## build-js - Copia Javascript
 
-Copia los javascript (*.js) de `src/assets/js` a  dist/assets/js` y de `src/assets/js/pages` a `dist/assets/js/pages`.
+Copia los javascript (*.js) de `src/assets/js` a  `dist/assets/js` y de `src/assets/js/pages` a `dist/assets/js/pages`.
 
 Infortunadamente algunos de los Javascript de `src` ya están minimizados (`pcoded.js`, `plugins/gmaps.min.js` y `vendor-all.min.js`). El uso de módulos que se detecta es:
 
-* `pcoded.js` no usa modulos, resulta ser el javascript principal, ese minimizado.
-* `vendor-all.min.js` parece usar UMD. Esta minimizado.
-* `plugins/gmaps.min.js parecer usar UMD. Está minimizado
+* `pcoded.js` no usa modulos, resulta ser el javascript principal, está minimizado.
+* `vendor-all.min.js` parece usar UMD, esta minimizado.
+* `plugins/gmaps.min.js parecer usar UMD, está minimizado
 
-Cada uno de los 3 js de `pages` requieren `jquery` y se agregan al DOM con `$(document).ready(function() { ...`. Se verifica que son cargados de manera individual desde html/map-google.html, html/chart-apex.html e index.html.
+Cada uno de los 3 js de `pages` requieren `jquery` y se agregan al DOM con `$(document).ready(function() { ...`. Se verifica que son cargados de manera individual desde `html/map-google.html`, `html/chart-apex.html` e `index.html`.
 
 ## build-html
 
-Esta regla copia de `src/html`  a `dist` pero haciendo inserciones de fragmentos disponibles en `src/html/layout` cada vez que en un html se usa algo como `@@include('archivo.html')`  Se explica en https://www.npmjs.com/package/gulp-file-include
+Esta regla copia de `src/html`  a `dist` pero haciendo inserciones de fragmentos disponibles en `src/html/layout` cada vez que en un html se usa algo como `@@include('archivo.html')`  Se explica en <https://www.npmjs.com/package/gulp-file-include>
 
 ## imgmin
 
