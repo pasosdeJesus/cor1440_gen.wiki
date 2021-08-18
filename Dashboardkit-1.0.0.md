@@ -46,7 +46,7 @@ gulp build sass build-js build-html imgmin
 
 Las reglas de la generación se especifican en `gulpfile.js`.
 
-Los paquetes citados en `package.json` y esas 6 reglas permiten generar el ejemplo de dashboardkit que ilustra sus posibilidades.  
+Entonces los paquetes citados en `package.json` y las 5 reglas del `gulpfile.js` (`build`,  `sass`, `build-js`, `build-html`, `imgmin`) permiten generar el ejemplo de dashboardkit que ilustra sus posibilidades.  
 
 # Paquetes que emplea
 
