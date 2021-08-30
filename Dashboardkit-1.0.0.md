@@ -1,6 +1,6 @@
 # Introducción
 
-Dashboardkit 1.0.0 es una plantilla de ejemplo con Bootstrap 5 originalmente distribuida en <https://dassboardkit.io>.  
+Dashboardkit 1.0.0 es una plantilla de ejemplo con Bootstrap 5 originalmente distribuida en <https://dashboardkit.io>.  
 
 Tiene una parte gratuita y una parte PRO con licenciamiento de costo incremental según forma de uso, llegando a un elevado precio para el caso SaaS, por esto empleamos la versión gratuita que tiene licencia MIT. A manera de referencia, dejamos una copia del zip con la versión gratuita en https://drive.google.com/file/d/1XEFdgm2tjKqmj-T4aCarPBooAdxBZt-n/view?usp=sharing
 
