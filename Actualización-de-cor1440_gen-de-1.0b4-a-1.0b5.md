@@ -1,6 +1,9 @@
 * En `Gemfile` agregar
 
       gem `apexcharts`
+  y ejecutar
+
+      bundle
 * En el directorio de `package.json` ejecutar:
 
       yarn add apexcharts
