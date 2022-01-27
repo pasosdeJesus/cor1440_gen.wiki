@@ -27,4 +27,4 @@ promesaRecursosSprockets.then((mensaje) => {
   root = window;                                                                 
   sip_prepara_eventos_comunes(root);                                             
 })            
-
+```
